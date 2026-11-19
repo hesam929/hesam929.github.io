@@ -58,6 +58,8 @@
   h3 { font-size: 1rem; font-weight: 800; margin: 1.6em 0 .4em; }
   details { margin: .4em 0; }
   summary { cursor: pointer; font-weight: 700; }
+  details.round { margin: 1.2em 0; border: 1px solid #e3d4b8; border-radius: 12px; padding: .2em 1em .6em; }
+  details.round > summary { font-size: 1.15em; padding: .6em 0; }
   footer { background: var(--deep); color: var(--on-deep); padding: 26px 0; font-size: .85rem; }
 </style>
 </head>
@@ -598,14 +600,16 @@
   <li>남은 칸 중에서 균등하게 뽑습니다(첫 회전은 칸마다 12.50%).</li>
 </ul>
 
-<h2 id="decogacha">8. 장식 뽑기 (제1회: 바닷속 보물)</h2>
-<p><strong>기간</strong>: 2026년 10월 28일 ~ 다음 장식 뽑기 출시까지 (다음 회차 날짜는 최소 1주일 전에 공식 디스코드에서 공지합니다).</p>
+<h2 id="decogacha">8. 장식 뽑기</h2>
+<p>회차마다 장식이 바뀝니다. 제2회부터는 10회 뽑기 확정 칸의 확률이 바뀌었습니다(회차별 표 참고). 다음 회차 날짜는 최소 1주일 전에 공식 디스코드에서 공지합니다. 회차 이름을 누르면 확률표를 펴고 접을 수 있습니다.</p>
+<details class="round"><summary>제1회: 바닷속 보물 (2026.10.28 ~ 2026.11.20)</summary>
+<p><strong>기간</strong>: 2026년 10월 28일 ~ 2026년 11월 20일 오전 9시(한국 시간)</p>
 <p><strong>얻는 방법</strong>: 상점의 장식 뽑기에서 1회 100다이아, 10회 1,000다이아(할인 없음).
 장식 뽑기권이 있으면 다이아보다 먼저 씁니다: 10장 이상이면 10회 뽑기에 10장, 10장 미만이면 1회 뽑기에 1장.</p>
 <ul>
   <li>뽑을 때마다 아래 표에서 한 품목을 뽑습니다. 10회 뽑기의 각 칸은 서로 독립입니다.</li>
   <li><strong>10회 뽑기 확정</strong>: 10칸 중 희귀 이상이 하나도 없으면 마지막 칸을 희귀 이상 품목 중에서 다시 뽑습니다(아래 「확정 칸」 열).</li>
-  <li><strong>누적 진행도</strong>: 뽑을 때마다(뽑기권 포함) 1씩 오르며, 200이 되면 <strong>전설 장식 선택 상자</strong>(인어 왕국 산호 성 또는 보물해삼 중 하나를 고름)를 받을 수 있습니다. 진행도는 다음 회차로 넘어가도 유지됩니다.</li>
+  <li><strong>누적 진행도</strong>: 뽑을 때마다(뽑기권 포함) 1씩 오르며, 200이 되면 그 회차의 <strong>전설 장식 선택 상자</strong>(제1회: 인어 왕국 산호 성 또는 보물해삼 중 하나를 고름)를 받을 수 있습니다. 진행도는 다음 회차로 넘어가도 유지됩니다.</li>
 </ul>
 <div class="table-scroll"><table>
 <tr><th>등급</th><th>품목</th><th>확률</th><th>확정 칸</th></tr>
@@ -642,6 +646,53 @@
 <tr><td>확정 칸</td><td>-</td><td>-</td><td>76.09%</td><td>17.08%</td><td>6.83%</td></tr>
 </table></div>
 <p>보물해삼은 보금자리에 놓으면 물고기 골드 생산량이 10% 늘어납니다(여러 개를 놓아도 한 번만 적용).</p>
+</details>
+
+<details class="round" open><summary>제2회: 바닷속 보물 (블랙 프라이데이) (2026.11.20 ~)</summary>
+<p><strong>기간</strong>: 2026년 11월 20일 오전 9시(한국 시간) ~ 다음 장식 뽑기 출시까지</p>
+<p><strong>얻는 방법</strong>: 상점의 장식 뽑기에서 1회 100다이아, 10회 1,000다이아(할인 없음).
+장식 뽑기권이 있으면 다이아보다 먼저 씁니다: 10장 이상이면 10회 뽑기에 10장, 10장 미만이면 1회 뽑기에 1장. 매일 첫 1회 뽑기는 광고를 보면 무료입니다.</p>
+<ul>
+  <li>뽑을 때마다 아래 표에서 한 품목을 뽑습니다. 10회 뽑기의 각 칸은 서로 독립입니다.</li>
+  <li><strong>10회 뽑기 확정</strong>: 10칸 중 희귀 이상이 하나도 없으면 마지막 칸을 다시 뽑습니다. 이 칸에서 영웅(5.00%)과 전설(2.00%)은 원래 확률 그대로이고, 일반·고급 몫은 희귀가 가져갑니다(희귀 93.00%). 같은 등급 안에서는 원래 확률의 비율대로 뽑습니다(아래 「확정 칸」 열).</li>
+  <li><strong>누적 진행도</strong>: 뽑을 때마다(뽑기권 포함) 1씩 오르며, 200이 되면 <strong>전설 장식 선택 상자</strong>(흑진주 궁전 또는 쇼핑해삼 중 하나를 고름)를 받을 수 있습니다. 진행도는 다음 회차로 넘어가도 유지됩니다.</li>
+</ul>
+<div class="table-scroll"><table>
+<tr><th>등급</th><th>품목</th><th>확률</th><th>확정 칸</th></tr>
+<tr><td>일반</td><td>골드 500</td><td>8.00%</td><td>-</td></tr>
+<tr><td>일반</td><td>골드 1,000</td><td>5.00%</td><td>-</td></tr>
+<tr><td>일반</td><td>골드 3,000</td><td>2.00%</td><td>-</td></tr>
+<tr><td>일반</td><td>진주 1개</td><td>5.00%</td><td>-</td></tr>
+<tr><td>일반</td><td>진주 2개</td><td>3.00%</td><td>-</td></tr>
+<tr><td>일반</td><td>진주 3개</td><td>2.00%</td><td>-</td></tr>
+<tr><td>일반</td><td>10% 일반 조합 아이템</td><td>5.00%</td><td>-</td></tr>
+<tr><td>고급</td><td>장식: 리본 선물 상자</td><td>7.18%</td><td>-</td></tr>
+<tr><td>고급</td><td>장식: 금화 탑</td><td>7.18%</td><td>-</td></tr>
+<tr><td>고급</td><td>장식: 조개 지갑</td><td>7.18%</td><td>-</td></tr>
+<tr><td>고급</td><td>장식: 거품 풍선 다발</td><td>7.18%</td><td>-</td></tr>
+<tr><td>고급</td><td>10% 고급 조합 아이템</td><td>3.00%</td><td>-</td></tr>
+<tr><td>고급</td><td>목재 1개</td><td>3.00%</td><td>-</td></tr>
+<tr><td>고급</td><td>석재 1개</td><td>3.00%</td><td>-</td></tr>
+<tr><td>고급</td><td>마법의 가루 1개</td><td>3.00%</td><td>-</td></tr>
+<tr><td>희귀</td><td>장식: 조개 쇼핑 카트</td><td>4.76%</td><td>19.87%</td></tr>
+<tr><td>희귀</td><td>장식: 황금 금고</td><td>4.76%</td><td>19.87%</td></tr>
+<tr><td>희귀</td><td>장식: 흑진주 보석함</td><td>4.76%</td><td>19.87%</td></tr>
+<tr><td>희귀</td><td>10% 희귀 조합 아이템</td><td>3.00%</td><td>12.52%</td></tr>
+<tr><td>희귀</td><td>장식 뽑기권 1장</td><td>5.00%</td><td>20.87%</td></tr>
+<tr><td>영웅</td><td>장식: 캡슐 뽑기 기계</td><td>2.00%</td><td>2.00%</td></tr>
+<tr><td>영웅</td><td>장식: 흑산호 샹들리에</td><td>2.00%</td><td>2.00%</td></tr>
+<tr><td>영웅</td><td>10% 영웅 조합 아이템</td><td>1.00%</td><td>1.00%</td></tr>
+<tr><td>전설</td><td>장식: 흑진주 궁전</td><td>0.50%</td><td>0.50%</td></tr>
+<tr><td>전설</td><td>장식: 쇼핑해삼</td><td>0.50%</td><td>0.50%</td></tr>
+<tr><td>전설</td><td>10% 전설 조합 아이템</td><td>1.00%</td><td>1.00%</td></tr>
+</table></div>
+<div class="table-scroll"><table>
+<tr><th>등급 합계</th><th>일반</th><th>고급</th><th>희귀</th><th>영웅</th><th>전설</th></tr>
+<tr><td>1회</td><td>30.00%</td><td>40.72%</td><td>22.28%</td><td>5.00%</td><td>2.00%</td></tr>
+<tr><td>확정 칸</td><td>-</td><td>-</td><td>93.00%</td><td>5.00%</td><td>2.00%</td></tr>
+</table></div>
+<p>쇼핑해삼은 보금자리에 놓으면 물고기 골드 생산 시 진주 획득 확률이 1.1배가 됩니다(여러 개를 놓아도 한 번만 적용).</p>
+</details>
 
 <h2>문의</h2>
 <p>
