@@ -92,8 +92,11 @@
       <td>이용자 간 거래소에서 사고판 내역</td>
       <td>거래소 이용 시</td><td>거래 처리, 부정 거래 방지</td></tr>
   <tr><td>기기·진단 정보</td>
-      <td>기기 모델명, 운영체제 버전, 앱 버전</td>
-      <td>자동 또는 문의 시</td><td>오류 원인 파악, 기기별 호환성 대응</td></tr>
+      <td>기기 모델명, 운영체제 버전, 앱 버전, 앱 비정상 종료·오류 기록(오류가 난 위치, 당시 기기 상태)</td>
+      <td>자동</td><td>오류 원인 파악, 기기별 호환성 대응</td></tr>
+  <tr><td>앱 이용 통계</td>
+      <td>앱 실행, 화면 이용, 이용 시간, 인앱 구매 이벤트, 대략적인 국가·지역(IP 주소로 추정)</td>
+      <td>자동</td><td>서비스 개선, 이용 현황 분석</td></tr>
   <tr><td>광고 식별자</td>
       <td>Google 광고 ID(ADID), iOS 광고 식별자(IDFA, 추적을 허용한 경우)</td>
       <td>자동(광고 SDK)</td><td>광고 제공, 광고 부정행위 방지, (동의 시) 맞춤 광고</td></tr>
@@ -132,6 +135,12 @@
       <td>로그인, 클라우드 저장, 서버 처리, 푸시 알림</td>
       <td>계정 식별자, 이메일(계정 연결 시), 게임 진행 데이터, 푸시 토큰, IP 주소</td>
       <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Google LLC</td><td>앱 비정상 종료·오류 수집</td>
+      <td>오류 기록, 기기 정보, 설치 식별자, 계정 식별자</td>
+      <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>Google LLC</td><td>앱 이용 통계</td>
+      <td>앱 인스턴스 ID, 광고 ID, 앱 이용 이벤트, 인앱 구매 이벤트, 대략적인 위치</td>
+      <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
   <tr><td>Google 로그인</td><td>Google LLC</td><td>구글 계정 연결(선택)</td>
       <td>이메일, 계정 식별자</td>
       <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
@@ -243,8 +252,11 @@ or postal address. <strong>Only if you link a Google or Apple account</strong> d
       <td>What you buy and sell on the player exchange</td>
       <td>When you use the exchange</td><td>Processing trades, preventing fraudulent trades</td></tr>
   <tr><td>Device and diagnostics</td>
-      <td>Device model, OS version, app version</td>
-      <td>Automatic or when you contact us</td><td>Diagnosing errors and device compatibility</td></tr>
+      <td>Device model, OS version, app version, app crash and error reports (where the error happened, device state at the time)</td>
+      <td>Automatic</td><td>Diagnosing errors and device compatibility</td></tr>
+  <tr><td>Usage statistics</td>
+      <td>App opens, screen views, session length, in-app purchase events, approximate country or region (estimated from IP address)</td>
+      <td>Automatic</td><td>Improving the service, usage analysis</td></tr>
   <tr><td>Advertising identifier</td>
       <td>Google Advertising ID (ADID), iOS advertising identifier (IDFA, if you allow tracking)</td>
       <td>Automatic (ad SDKs)</td><td>Serving ads, ad fraud prevention, personalised ads where consented</td></tr>
@@ -281,6 +293,12 @@ We do not sell this information or give it to third parties for advertising.</p>
       <td>Sign-in, cloud save, server processing, push notifications</td>
       <td>Account identifiers, email (if linked), game progress, push token, IP address</td>
       <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Google LLC</td><td>Crash and error reporting</td>
+      <td>Error reports, device info, installation identifier, account identifier</td>
+      <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>Google LLC</td><td>Usage statistics</td>
+      <td>App instance ID, advertising ID, app usage events, in-app purchase events, approximate location</td>
+      <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
   <tr><td>Google Sign-In</td><td>Google LLC</td><td>Linking a Google account (optional)</td>
       <td>Email, account identifier</td>
       <td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
